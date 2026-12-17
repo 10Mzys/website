@@ -201,7 +201,7 @@ redirect_from:
       <div class="news-item">
       <span class="news-tag">ICLR 2027</span>
       Three papers including one solely authored paper <a href="https://arxiv.org/pdf/2609.32365"><strong>Graph Memory: Spectral Associative Memory via Dirichlet Energy</strong></a>, <a href="https://arxiv.org/pdf/2505.09756"><strong>LOD: Latent Objective Discovery in Heterogeneous Multi-Agent Reinforcement Learning</strong></a> and <a href="https://arxiv.org/pdf/2609.35948"><strong>Intrinsic Associative Memory on Riemannian Manifolds: Curvature, Capacity, and Emergent Modes</strong></a>
-       are accepted by <strong>ICLR 2027</strong>! See you in San Francisco!.
+       are accepted by <strong>ICLR 2027</strong>! See you in San Francisco!
     </div>
 
       <div class="news-item">
