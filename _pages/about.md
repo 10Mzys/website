@@ -148,8 +148,7 @@ redirect_from:
       I received my Ph.D. in Statistics from UC Davis, where I was co-advised by
       <a href="https://sites.google.com/view/kriznakumar/">Prof. Krishna Balasubramanian</a> and
       <a href="https://www.stat.ucdavis.edu/~polonik/">Prof. Wolfgang Polonik</a>.
-      Before UC Davis, I received my B.S. in Mathematics from Fudan University, where I was advised by
-      <a href="https://mastone1983.github.io/">Prof. Lei Shi</a>.
+      Before UC Davis, I received my B.S. in Mathematics from Fudan University</a>.
     </p>
 
     <p>
