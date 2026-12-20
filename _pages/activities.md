@@ -157,6 +157,14 @@ author_profile: false
     <div class="activity-year">2026</div>
     <div class="activity-list">
 
+              <div class="activity-item">
+        <div class="activity-date">Dec 19</div>
+        <div class="activity-body">
+          <div class="activity-title">Invited talk: Memorization and Generalization in Associative Memories</div>
+          <div class="activity-meta">机器记忆智能学术研讨会，西安，中国a</div>
+        </div>
+      </div>
+
           <div class="activity-item">
         <div class="activity-date">Dec 12-Dec 14</div>
         <div class="activity-body">
